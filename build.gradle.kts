@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "io.taraxacum"
-version = "3.0.1"
+version = "3.0.2"
 
 // 原 Java 17；2026-11-07 随 Slimefun4 2025.1 / Paper 1.21 升到 21。
 // 不用 toolchain，避免本机/CI JDK 不一致解析失败。
