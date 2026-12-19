@@ -12,6 +12,9 @@
 .project
 dependency-reduced-pom.xml
 .workbuddy/
+.codegraph/
+.trellis/
+.codebuddy/
 .gradle/
 build/
 !gradle/wrapper/gradle-wrapper.jar

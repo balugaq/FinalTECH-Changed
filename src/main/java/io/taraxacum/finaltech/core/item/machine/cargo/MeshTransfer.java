@@ -24,7 +24,6 @@ import me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config;
 import me.mrCookieSlime.Slimefun.api.BlockStorage;
 import me.mrCookieSlime.Slimefun.api.inventory.BlockMenu;
 import org.bukkit.Location;
-import org.bukkit.Material;
 import org.bukkit.Particle;
 import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
@@ -389,7 +388,7 @@ public class MeshTransfer extends AbstractCargo implements RecipeItem {
         }
         while (true) {
             particleLocationList.add(LocationUtil.getCenterLocation(result));
-            if (result.getType() == Material.IRON_CHAIN) {
+            if (result.getType() == VersionedMaterial.IRON_CHAIN) {
                 result = result.getRelative(blockFace);
                 continue;
             }
